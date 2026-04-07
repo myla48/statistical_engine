@@ -47,6 +47,6 @@ The goal is to analyze raw numerical data, detect outliers, and understand the b
 1. Clone the repository:
 
 ```bash
-git clone <https://github.com/myla48/statistical_engine>
+git clone https://github.com/myla48/statistical_engine
 cd statistical_engine
 ```
